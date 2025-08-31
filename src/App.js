@@ -14,6 +14,7 @@ const mockMessages = {
     { id: 'msg3', content: 'I\'d be happy to help! What kind of project are you working on?', role: 'assistant', created_at: '2024-01-01T10:03:00Z' }
   ],
   chat2: [
+    
     { id: 'msg4', content: 'What are the latest trends in web development?', role: 'user', created_at: '2024-01-01T11:01:00Z' },
     { id: 'msg5', content: 'Some key trends include React Server Components, AI integration, and improved developer experience tools. Would you like me to elaborate on any of these?', role: 'assistant', created_at: '2024-01-01T11:02:00Z' }
   ]
@@ -29,6 +30,7 @@ const Auth = ({ onLogin }) => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     setIsLoading(true);
+    // testting pull request
     
     // Simulate API call
     setTimeout(() => {
